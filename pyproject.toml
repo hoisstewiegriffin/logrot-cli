@@ -1,0 +1,13 @@
+[project]
+name = "logrot-cli"
+version = "0.1.0"
+description = "Size based nginx log rotation"
+authors = [{ name = "Louis Perrin" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+logrot = "logrot:main"
+
+[tool.setuptools]
+py-modules = ["logrot"]
